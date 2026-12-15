@@ -1,6 +1,6 @@
 cask "airseek" do
-  version "0.1.0"
-  sha256 "db43dc921d134ccb34d553b73893242346dab1b612f180ab6eefb7d530c2c851"
+  version "0.1.1"
+  sha256 "b8b6a9215a0327f98d7b3b4d433046c7880a8f18b881046c6dd4be2751eb522a"
 
   url "https://github.com/arcmere/airseek/releases/download/v#{version}/Airseek-#{version}.dmg"
   name "Airseek"
